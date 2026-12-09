@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Spaceship Design
+title: statics portfolio yay
 description: Just a spaceship that I designed
 technologies:
   - SolidWorks
