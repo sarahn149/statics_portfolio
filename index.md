@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I study mechanical engineering. I like too work on boat. I like working with my team on boat. I hope for a summer internship. 
