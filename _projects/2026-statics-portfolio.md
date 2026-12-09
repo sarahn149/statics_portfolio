@@ -1,12 +1,11 @@
 ---
 layout: project
 title: statics portfolio yay
-description: Just a spaceship that I designed
+description: designing a statically sound truss
 technologies:
-  - SolidWorks
-  - Machining
+  - google sheets
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/truss.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
