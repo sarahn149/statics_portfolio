@@ -47,4 +47,7 @@ The pedestrian load is distributed symmetrically between the two trusses. The me
 
 Reducing the wall thickness from 3 mm down to 2 mm reduced the overall truss mass by 32.2%. The final design still statisfies the strength, buckling, and deflection requirements with the same loading conditions.
 
+## Supporting Calculations and Drawings
+
+[View handwritten calculations and truss drawings (PDF).] ({{ site.baseurl }}/assets/StaticsPortfolioNotebook.pdf)
 
