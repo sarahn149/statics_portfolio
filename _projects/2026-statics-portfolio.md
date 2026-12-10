@@ -33,11 +33,12 @@ A pin support and a roller support were used and can be seen in the boundary con
 The pedestrian load is distributed symmetrically between the two trusses. The method of joints was used to calculate member forces and the self-weight of the structure was taken into account. Axial stress, factors of safety for yielding and buckling were also calculated. Additionally the unit load method was used to find vertical deflection. Google sheets waas used to automate the calculations and compare designs.
 
 ## Design Comparison
+
 | Property | Initial Design | Final Design |
 | --- | --- | --- |
 | Outer diameter (mm) | 60 | 60 |
 | Wall thickness (mm) | 3 | 2 |
-| Total tryss mass (kg) | 380.024 | 257.794 |
+| Total truss mass (kg) | 380.024 | 257.794 |
 | Minimum yield FOS | 13.743 | 9.677 |
 | Minimum buckling FOS | 4.910 | 3.574 |
 | Deflection (mm) | 1.658 | 2.353 |
