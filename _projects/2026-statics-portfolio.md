@@ -1,18 +1,34 @@
 ---
 layout: project
-title: statics portfolio yay
+title: statics portfolio 
 description: designing a statically sound truss
 technologies:
   - google sheets
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+imagealt: Warren truss pedestrian bridge design
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+## Summary and Deign Goals
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+The goal of this project was to design a lightweight pedestrian bridge that satisfies the strength, stability, and deflection requirements. A Warren truss design was chosen because of its simple geometry, triangular arrangement, and efficient distribution of loads.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+The design requirements were:
+
+- Bridge span: 12 m
+- Bridge width: 2 m
+- Truss height: 2-3 m
+- Maximum pedestrian load: 30 kN
+- Minimum factor of safety: 2.0
+- Maximum vertical deflection: 25 mm
+
+## Truss Geometry and Design
+
+The bridge is made up of two identical Warren trusses. Each truss has 9 joints and 15 members. All of the members are 3 meters long, and the truss has a height of 2.598 m. The diagonal members make an angle of 60 degrees.
+
+A pin support and a roller support were used and can be seen in the boundary conditions.
+
+## Free-Body Diagrams and Member Force Analysis
+
+
 
