@@ -5,7 +5,7 @@ description: designing a statically sound truss
 technologies:
   - google sheets
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/warren.jpg
+image: /assets/images/warren.png
 imagealt: Warren truss pedestrian bridge design
 ---
 
