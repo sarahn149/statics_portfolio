@@ -51,3 +51,7 @@ Reducing the wall thickness from 3 mm down to 2 mm reduced the overall truss mas
 
 [View handwritten calculations and truss drawings (PDF)]({{ site.baseurl }}/assets/StaticsPortfolioNotebook.pdf)
 
+## Spreadsheet Analysis
+
+[View Google Sheets calulations](https://docs.google.com/spreadsheets/d/1DtVzLgF7KTB9WinZ6_xQriQyjsWWv_DssJGZ0HJnmPE/edit?usp=sharing)
+
